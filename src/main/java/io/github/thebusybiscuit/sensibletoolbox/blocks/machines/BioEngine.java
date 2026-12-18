@@ -65,11 +65,7 @@ public class BioEngine extends Generator {
         fuelItems.addFuel(new ItemStack(Material.DIRT), true, 0.5, 20);
         fuelItems.addFuel(new ItemStack(Material.GRASS_BLOCK), true, 0.5, 20);
 
-        for (Material flower : Tag.SMALL_FLOWERS.getValues()) {
-            fuelItems.addFuel(new ItemStack(flower), true, 11, 80);
-        }
-
-        for (Material flower : Tag.TALL_FLOWERS.getValues()) {
+        for (Material flower : Tag.FLOWERS.getValues()) {
             fuelItems.addFuel(new ItemStack(flower), true, 11, 80);
         }
 
